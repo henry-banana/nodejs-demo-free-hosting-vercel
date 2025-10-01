@@ -3,7 +3,7 @@ const app = express();
 
 // Route chính, trả về lời chào
 app.get('/', (req, res) => {
-  res.send('Chào mừng đến với Node.js API demo trên Vercel!');
+  res.send('23120255 - 23120262 - 23120264 xin chàooooo!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!');
 });
 
 // Route API, trả về thời gian hiện tại
